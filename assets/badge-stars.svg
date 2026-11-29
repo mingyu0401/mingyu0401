@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28" role="img" aria-label="TOTAL STARS: 17">
+  <title>TOTAL STARS: 17</title>
+  <defs><clipPath id="pill"><rect width="132" height="28" rx="14"/></clipPath></defs>
+  <g clip-path="url(#pill)">
+    <rect width="132" height="28" fill="#555555"/>
+    <rect x="99" width="33" height="28" fill="#F9A86C"/>
+  </g>
+  <g font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#ffffff" text-anchor="middle">
+    <text x="49.5" y="17.4">TOTAL STARS</text>
+    <text x="115.5" y="17.4">17</text>
+  </g>
+</svg>

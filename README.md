@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mingyu0401/LiveXP/releases"><img alt="LiveXP Release" src="https://img.shields.io/github/v/release/mingyu0401/lIVEXP?style=for-the-badge&label=LiveXP%20Release&color=ff7fa5"/></a>
-  <a href="https://github.com/mingyu0401/LiveXP"><img alt="LiveXP Stars" src="https://img.shields.io/github/stars/mingyu0401/LiveXP?style=for-the-badge&color=f9a86c"/></a>
-  <a href="https://github.com/mingyu0401"><img alt="Followers" src="https://img.shields.io/github/followers/mingyu0401?style=for-the-badge&color=6e82ff"/></a>
-  <a href="https://www.mingyu0401.com"><img alt="Website" src="https://img.shields.io/badge/Website-www.mingyu0401.com-6e82ff?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <img alt="Top Language" src="https://img.shields.io/github/languages/top/mingyu0401/EMOO?style=for-the-badge&color=3ddc84"/>
+  <a href="https://www.mingyu0401.com"><img alt="Website" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-website.svg"/></a>
+  <a href="https://github.com/mingyu0401?tab=repositories&amp;sort=stargazers"><img alt="Total Stars" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-stars.svg"/></a>
+  <a href="https://github.com/mingyu0401/LiveXP/releases"><img alt="LiveXP Release" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-release.svg"/></a>
+  <a href="https://github.com/mingyu0401"><img alt="Followers" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-followers.svg"/></a>
+  <img alt="Top Language" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-language.svg"/>
 </p>
 
 <p align="center">

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="28" viewBox="0 0 116 28" role="img" aria-label="FOLLOWERS: 1">
+  <title>FOLLOWERS: 1</title>
+  <defs><clipPath id="pill"><rect width="116" height="28" rx="14"/></clipPath></defs>
+  <g clip-path="url(#pill)">
+    <rect width="116" height="28" fill="#555555"/>
+    <rect x="91" width="25" height="28" fill="#6E82FF"/>
+  </g>
+  <g font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#ffffff" text-anchor="middle">
+    <text x="45.5" y="17.4">FOLLOWERS</text>
+    <text x="103.5" y="17.4">1</text>
+  </g>
+</svg>
