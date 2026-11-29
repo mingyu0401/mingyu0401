@@ -39,18 +39,18 @@
 <h2 align="center">🛠 技术栈</h2>
 
 <p align="center">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img alt="Android" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-android.svg"/>
+  <img alt="Kotlin" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-kotlin.svg"/>
+  <img alt="Jetpack Compose" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-compose.svg"/>
+  <img alt="Git" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-git.svg"/>
 </p>
 
 <p align="center">
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img alt="Vue.js" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-vue.svg"/>
+  <img alt="Node.js" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-node.svg"/>
+  <img alt="JavaScript" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-js.svg"/>
+  <img alt="HTML5" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-html.svg"/>
+  <img alt="CSS3" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-css.svg"/>
 </p>
 
 <h2 align="center">📦 主打项目</h2>

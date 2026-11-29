@@ -20,9 +20,12 @@ const H = 28; // pill height
 const PAD = 9; // inner padding on each side of a segment
 const FS = 9.5; // font size
 const TRACK = 0.8; // letter-spacing
-const ICON_GAP = 14; // space reserved for an inline icon
+const ICON_GAP = 14; // space reserved for the globe icon
+const ICON_SIZE = 13; // inline brand icons (tech stack row)
+const ICON_TEXT_GAP = 5;
 const LABEL_BG = '#555555';
 const TEXT = '#ffffff';
+const DARK = '#1b1f27'; // text/icon on light backgrounds
 const FONT = "Verdana,'DejaVu Sans',Geneva,sans-serif";
 
 // Verdana Bold advance widths in em (measured from verdanab.ttf).
@@ -52,6 +55,19 @@ const BADGES = [
   { file: 'badge-release.svg', label: 'LiveXP Release', color: '#FF7FA5', text: (s) => s.release },
   { file: 'badge-followers.svg', label: 'Followers', color: '#6E82FF', text: (s) => String(s.followers) },
   { file: 'badge-language.svg', label: (s) => s.language, color: '#3DDC84', text: (s) => s.languageShare },
+];
+
+// Tech stack row: single-colour pills with a brand icon.
+const TECHS = [
+  { file: 'badge-tech-android.svg', label: 'Android', color: '#3DDC84', icon: 'android' },
+  { file: 'badge-tech-kotlin.svg', label: 'Kotlin', color: '#7F52FF', icon: 'kotlin' },
+  { file: 'badge-tech-compose.svg', label: 'Jetpack Compose', color: '#4285F4', icon: 'jetpackcompose' },
+  { file: 'badge-tech-git.svg', label: 'Git', color: '#F05032', icon: 'git' },
+  { file: 'badge-tech-vue.svg', label: 'Vue.js', color: '#4FC08D', icon: 'vuedotjs' },
+  { file: 'badge-tech-node.svg', label: 'Node.js', color: '#339933', icon: 'nodedotjs' },
+  { file: 'badge-tech-js.svg', label: 'JavaScript', color: '#F7DF1E', icon: 'javascript', dark: true },
+  { file: 'badge-tech-html.svg', label: 'HTML5', color: '#E34F26', icon: 'html5' },
+  { file: 'badge-tech-css.svg', label: 'CSS3', color: '#1572B6', icon: 'css' },
 ];
 
 function textWidth(s) {
@@ -110,6 +126,70 @@ function render(label, value, color, withIcon) {
     ''
   );
   return parts.join('\n');
+}
+
+function renderTech(label, color, iconPaths, dark) {
+  const L = label.toUpperCase();
+  const ink = dark ? DARK : TEXT;
+  const hasIcon = !!(iconPaths && iconPaths.length);
+  const iconW = hasIcon ? ICON_SIZE + ICON_TEXT_GAP : 0;
+  const W = PAD * 2 + iconW + Math.ceil(textWidth(L));
+
+  const baseY = (H / 2 + FS * 0.36).toFixed(1);
+  const textX = (PAD + iconW + (W - PAD * 2 - iconW) / 2).toFixed(1);
+
+  const parts = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(L) + '">',
+    '  <title>' + esc(L) + '</title>',
+    '  <defs><clipPath id="pill"><rect width="' + W + '" height="' + H + '" rx="' + H / 2 + '"/></clipPath></defs>',
+    '  <g clip-path="url(#pill)"><rect width="' + W + '" height="' + H + '" fill="' + color + '"/></g>',
+  ];
+  if (hasIcon) {
+    parts.push(
+      '  <g transform="translate(' + PAD + ' ' + (H - ICON_SIZE) / 2 + ') scale(' + ICON_SIZE / 24 + ')" fill="' + ink + '">' +
+        iconPaths.map((d) => '<path d="' + d + '"/>').join('') +
+        '</g>'
+    );
+  }
+  parts.push(
+    '  <text x="' + textX + '" y="' + baseY + '" font-family="' + FONT + '" font-size="' + FS + '" font-weight="700" letter-spacing="' + TRACK + '" fill="' + ink + '" text-anchor="middle">' + esc(L) + '</text>',
+    '</svg>',
+    ''
+  );
+  return parts.join('\n');
+}
+
+// Brand icons come from simple-icons; the paths are cached in assets/badge-icons.json
+// so re-running the build never needs the network.
+async function loadIcons(slugs) {
+  const cacheFile = path.join(ASSETS, 'badge-icons.json');
+  let cache = {};
+  if (fs.existsSync(cacheFile)) {
+    try {
+      cache = JSON.parse(fs.readFileSync(cacheFile, 'utf8'));
+    } catch (e) {
+      console.warn('! badge-icons.json unreadable, refetching:', e.message);
+    }
+  }
+
+  let dirty = false;
+  for (const slug of slugs) {
+    if (cache[slug] && cache[slug].length) continue;
+    try {
+      const res = await fetch('https://cdn.simpleicons.org/' + slug);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const svg = await res.text();
+      const paths = [...svg.matchAll(/\sd="([^"]+)"/g)].map((m) => m[1]);
+      if (!paths.length) throw new Error('no path data');
+      cache[slug] = paths;
+      dirty = true;
+      console.log('icon:', slug, '(' + paths.length + ' path)');
+    } catch (e) {
+      console.warn('! icon ' + slug + ':', e.message);
+    }
+  }
+  if (dirty) fs.writeFileSync(cacheFile, JSON.stringify(cache, null, 2) + '\n');
+  return cache;
 }
 
 async function api(pathname) {
@@ -186,5 +266,12 @@ async function refresh(state) {
     const svg = render(label, badge.text(state), badge.color, !!badge.icon);
     fs.writeFileSync(path.join(ASSETS, badge.file), svg);
     console.log('badge:', badge.file, label + ': ' + badge.text(state));
+  }
+
+  const icons = await loadIcons([...new Set(TECHS.map((t) => t.icon))].filter(Boolean));
+  for (const tech of TECHS) {
+    const svg = renderTech(tech.label, tech.color, icons[tech.icon], tech.dark);
+    fs.writeFileSync(path.join(ASSETS, tech.file), svg);
+    console.log('tech :', tech.file, tech.label);
   }
 })();

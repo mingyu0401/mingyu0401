@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="28" viewBox="0 0 76 28" role="img" aria-label="HTML5">
+  <title>HTML5</title>
+  <defs><clipPath id="pill"><rect width="76" height="28" rx="14"/></clipPath></defs>
+  <g clip-path="url(#pill)"><rect width="76" height="28" fill="#E34F26"/></g>
+  <g transform="translate(9 7.5) scale(0.5416666666666666)" fill="#ffffff"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></g>
+  <text x="47.0" y="17.4" font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#ffffff" text-anchor="middle">HTML5</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="28" viewBox="0 0 77 28" role="img" aria-label="VUE.JS">
+  <title>VUE.JS</title>
+  <defs><clipPath id="pill"><rect width="77" height="28" rx="14"/></clipPath></defs>
+  <g clip-path="url(#pill)"><rect width="77" height="28" fill="#4FC08D"/></g>
+  <g transform="translate(9 7.5) scale(0.5416666666666666)" fill="#ffffff"><path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/></g>
+  <text x="47.5" y="17.4" font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#ffffff" text-anchor="middle">VUE.JS</text>
+</svg>
