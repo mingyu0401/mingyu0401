@@ -1,116 +1,123 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/banner.gif" width="100%" alt="明雨 Mingyu · Android 开发者 · EMOO 作者"/>
+  <img src="assets/banner.gif" width="100%" alt="明雨 Mingyu · Android 开发者 · EMOO 和 LiveXP 作者"/>
 </p>
 
 <p align="center">
-  <a href="https://www.mingyu0401.com"><img alt="Website" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-website.svg"/></a>
-  <a href="https://github.com/mingyu0401?tab=repositories&amp;sort=stargazers"><img alt="Total Stars" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-stars.svg"/></a>
-  <a href="https://github.com/mingyu0401/LiveXP/releases"><img alt="LiveXP Release" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-release.svg"/></a>
-  <a href="https://github.com/mingyu0401"><img alt="Followers" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-followers.svg"/></a>
-  <img alt="Top Language" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-language.svg"/>
+  你好，我是 <strong>明雨（Mingyu）</strong>。计算机科学与技术专业大四学生、Android 开发者，开源工具 <a href="https://github.com/mingyu0401/EMOO"><strong>EMOO</strong></a> 与 <a href="https://github.com/mingyu0401/LiveXP"><strong>LiveXP</strong></a> 的作者。
 </p>
 
 <p align="center">
-  👋 Hi, I'm <b>明雨 (Mingyu)</b> —— 计算机科学与技术专业大四学生，Android 开发者，开源工具 <a href="https://github.com/mingyu0401/EMOO"><b>EMOO</b></a> 与 <a href="https://github.com/mingyu0401/LiveXP"><b>LiveXP</b></a> 的作者。
+  <a href="https://www.mingyu0401.com"><img alt="个人网站" src="assets/badge-website.svg"/></a>
+  <a href="https://github.com/mingyu0401?tab=repositories&amp;sort=stargazers"><img alt="仓库总星标" src="assets/badge-stars.svg"/></a>
+  <a href="https://github.com/mingyu0401/LiveXP/releases"><img alt="LiveXP 版本" src="assets/badge-release.svg"/></a>
+  <a href="https://github.com/mingyu0401?tab=followers"><img alt="关注者数" src="assets/badge-followers.svg"/></a>
+  <img alt="EMOO 主要语言及占比" src="assets/badge-language.svg"/>
 </p>
 
----
+## 开源项目
 
-<h2 align="center">✨ 关于我</h2>
+<table>
+  <thead>
+    <tr>
+      <th scope="col" width="50%" align="left"><a href="https://github.com/mingyu0401/EMOO">EMOO</a> · Android 工具</th>
+      <th scope="col" width="50%" align="left"><a href="https://github.com/mingyu0401/LiveXP">LiveXP</a> · Xposed 模块</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr valign="top">
+      <td>
+        <p><strong>图片分类、管理与一键发送</strong></p>
+        <ul>
+          <li><strong>智能分类</strong> · 自动整理手机图片，让杂乱的相册井井有条</li>
+          <li><strong>高效管理</strong> · 浏览、筛选和批量操作</li>
+          <li><strong>一键发送</strong> · 基于无障碍或 Shizuku，把图片和文件一步直达微信、QQ</li>
+        </ul>
+      </td>
+      <td>
+        <p><strong>为 QQ 补上实况照片</strong></p>
+        <ul>
+          <li><strong>实况识别</strong> · 自动检测聊天中的实况图，在气泡右上角加点环角标</li>
+          <li><strong>实况播放</strong> · 点开大图播放一次内嵌视频，播完回到照片，点击图标可重播</li>
+          <li><strong>翻页续播</strong> · 左右滑到下一张实况图自动续播，拖动即停</li>
+        </ul>
+      </td>
+    </tr>
+    <tr valign="top">
+      <td>
+        <a href="https://github.com/mingyu0401/EMOO"><kbd>源码</kbd></a>
+        <a href="https://github.com/mingyu0401/EMOO/releases"><kbd>下载 Release</kbd></a>
+        <a href="mailto:mingyu0401@qq.com"><kbd>反馈</kbd></a>
+      </td>
+      <td>
+        <a href="https://github.com/mingyu0401/LiveXP"><kbd>源码</kbd></a>
+        <a href="https://github.com/mingyu0401/LiveXP/releases"><kbd>下载 Release</kbd></a>
+        <a href="https://github.com/mingyu0401/LiveXP/issues"><kbd>提交 Issue</kbd></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## 关于我
+
+- **计算机专业大四学生** · 本科在读，正把课堂上学的东西做成真实的产品。
+- **爱折腾的开发者** · 从 Android 到 Web，喜欢把奇思妙想变成能用的东西。
+- **精通 Python** · 熟练使用 Python 开发，日常用它写脚本和做自动化。
+- **爱找茬的细节控** · 善于发现软件 Bug 和使用痛点，比如 OPPO 相册的 GIF 无法正常拖拽发送到微信，以及荣耀 WinPad 上遇到的一系列 Bug。
+- **硬核玩家** · 擅长打游戏，PC 游玩 5000h+，手游游玩 4000h+。
+- **把工具做顺手** · 相信好工具能消除重复劳动，EMOO 是第一个实践。
+- **持续学习** · Kotlin、Jetpack Compose、Node.js 和前端动画。
+- **AI 提效实践者** · 熟练使用 Claude Desktop、Qoder、Codex、WorkBuddy 等 Agent 工具开发，让 AI 处理重复劳动，自己专注设计与决策。
+
+### 技术栈
+
+<p>
+  <img alt="Android" src="assets/badge-tech-android.svg"/>
+  <img alt="Kotlin" src="assets/badge-tech-kotlin.svg"/>
+  <img alt="Jetpack Compose" src="assets/badge-tech-compose.svg"/>
+</p>
+<p>
+  <img alt="Vue.js" src="assets/badge-tech-vue.svg"/>
+  <img alt="Node.js" src="assets/badge-tech-node.svg"/>
+  <img alt="JavaScript" src="assets/badge-tech-js.svg"/>
+  <img alt="HTML5" src="assets/badge-tech-html.svg"/>
+  <img alt="CSS3" src="assets/badge-tech-css.svg"/>
+  <img alt="Git" src="assets/badge-tech-git.svg"/>
+</p>
+
+### 个人奖项
+
+- 🥉 **浙江省蓝桥杯鸿蒙应用开发赛** · 三等奖（2026.04）
+- 🎯 **卡拉彼丘 26SP4 赛季** · 360 伤奇点（TOP160，游戏成就）
+
+## GitHub 统计
 
 <p align="center">
-  🎓 <b>计算机专业大四学生</b> —— 本科在读，计算机科学与技术专业，正把课堂上学到的东西一个个做成真实的产品。<br/>
-  🛠 <b>爱折腾的开发者</b> —— 从 Android 到 Web，喜欢把脑子里的奇思妙想一行行变成能用的东西。<br/>
-  🐍 <b>精通 Python</b> —— 熟练运用 Python 语言进行开发，脚本与自动化是日常武器。<br/>
-  🐛 <b>爱找茬的细节控</b> —— 善于发现软件使用中的 bug 与痛点，如OPPO相册里GIF图无法正常拖拽发送到微信，荣耀winpad的一大堆bug。<br/>
-  🎮 <b>硬核玩家</b> —— 有较高游戏实力，PC 游玩 5000h+，手游游玩 4000h+。<br/>
-  📂 <b>把工具做顺手</b> —— 相信好工具应该消除重复劳动，EMOO 就是这种想法的第一个示例。<br/>
-  🌱 <b>持续学习中</b> —— Kotlin / Compose / Node / 前端动画，哪块缺补哪块，永远在升级。<br/>
-  🤖 <b>AI 提效实践者</b> —— 熟练使用Claude Desktop、Qoder、Codex、WorkBuddy等Agent工具进行开发，让AI处理重复劳动，人专注设计与决策。
+  <img width="360" alt="GitHub 公开统计：总星标、年度提交、拉取请求、议题、提交涉及的仓库与估算评级" src="assets/profile-stats.svg"/>
+  <img width="360" alt="公开仓库中占比最高的六种语言" src="assets/profile-languages.svg"/>
 </p>
 
-<h2 align="center">🏆 个人奖项</h2>
+### 🐍 贪吃蛇
 
-<p align="center">
-  🥉 <b>浙江省蓝桥杯鸿蒙应用开发赛</b> 三等奖 —— 2026.04<br/>
-  🎯 <b>卡拉彼丘 26SP4 赛季</b> 360 伤奇点 [TOP160] <sub>(游戏成就，乱入的)</sub>
-</p>
-
-<h2 align="center">🛠 技术栈</h2>
-
-<p align="center">
-  <img alt="Android" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-android.svg"/>
-  <img alt="Kotlin" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-kotlin.svg"/>
-  <img alt="Jetpack Compose" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-compose.svg"/>
-  <img alt="Git" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-git.svg"/>
-</p>
-
-<p align="center">
-  <img alt="Vue.js" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-vue.svg"/>
-  <img alt="Node.js" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-node.svg"/>
-  <img alt="JavaScript" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-js.svg"/>
-  <img alt="HTML5" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-html.svg"/>
-  <img alt="CSS3" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/badge-tech-css.svg"/>
-</p>
-
-<h2 align="center">📦 主打项目</h2>
-
-<p align="center">
-  <a href="https://github.com/mingyu0401/EMOO"><b>EMOO</b></a> · Android 图片分类、管理与「一键发送」工具<br/>
-  让杂乱的相册井井有条，把图片和文件一步直达微信、QQ。
-</p>
-
-- 🧠 <b>智能分类</b> —— 自动整理手机里的图片，杂乱的相册从此井井有条
-- 🗂 <b>高效管理</b> —— 浏览、筛选、批量操作，管理图片快而稳
-- 📤 <b>一键发送</b> —— 基于无障碍 / Shizuku，图片和文件一步直达微信、QQ
-
-<p align="center">
-  <a href="https://github.com/mingyu0401/EMOO"><kbd>📦 源码仓库</kbd></a>
-  <a href="https://github.com/mingyu0401/EMOO/releases"><kbd>⬇️ 下载 Release</kbd></a>
-  <a href="mailto:mingyu0401@qq.com"><kbd>✉️ 反馈交流</kbd></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mingyu0401/LiveXP"><b>LiveXP</b></a> · 为 QQ 补上「实况照片」的开源 Xposed 模块<br/>
-  在聊天界面识别实况图片，气泡加「实况」角标，点开大图自动播放内嵌视频。
-</p>
-
-- 🔍 <b>实况识别</b> —— 聊天里的实况图片自动检测，气泡右上角显示点环角标
-- ▶️ <b>实况播放</b> —— 点开实况图自动播放一次内嵌视频，播完回到照片，图标可重播
-- 🔄 <b>翻页续播</b> —— 相册左右滑动切到下一张实况图自动续播，拖动即停
-
-<p align="center">
-  <a href="https://github.com/mingyu0401/LiveXP"><kbd>📦 源码仓库</kbd></a>
-  <a href="https://github.com/mingyu0401/LiveXP/releases"><kbd>⬇️ 下载 Release</kbd></a>
-  <a href="https://github.com/mingyu0401/LiveXP/issues"><kbd>🐞 提交 Issue</kbd></a>
-</p>
-
-<h2 align="center">📊 GitHub 统计</h2>
-
-<p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mingyu0401&show_icons=true&hide_border=true&bg_color=121627&title_color=ff7fa5&text_color=f5f2ee&icon_color=f9a86c&border_radius=12&card_width=430"/>
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mingyu0401&layout=compact&hide_border=true&bg_color=121627&title_color=ff7fa5&text_color=f5f2ee&border_radius=12&card_width=360&langs_count=6"/>
-</p>
-
-<h2 align="center">🐍 贪吃蛇 · 其实绿色没那么多你也不想蛇蛇饿似吧:)</h2>
+其实绿色没那么多，你也不想蛇蛇饿似吧 :)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/mingyu0401/mingyu0401/main/assets/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg"/>
+    <img width="100%" alt="贪吃蛇在 GitHub 贡献格子上移动" src="assets/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
 
-<h2 align="center">📬 联系我</h2>
+## 联系我
+
+- **网站** · [www.mingyu0401.com](https://www.mingyu0401.com)
+- **邮箱** · [mingyu0401@qq.com](mailto:mingyu0401@qq.com)
+- **QQ** · `1040132790`
+- **微信** · `mingyu1145141`
+
+---
 
 <p align="center">
-  🌐 网站&nbsp;&nbsp;<a href="https://www.mingyu0401.com">www.mingyu0401.com</a><br/>
-  ✉️ 邮箱&nbsp;&nbsp;mingyu0401@qq.com<br/>
-  💬 QQ&nbsp;&nbsp;1040132790<br/>
-  🟢 微信&nbsp;&nbsp;mingyu1145141
+  © 2013–2026 <strong>明雨 Mingyu</strong> · <em>Keep building, keep playing.</em><br/>
+  <sub>Made with ☕ · 💻 · ✨ | Powered by Qoder</sub>
 </p>
-
-<p align="center">© 2013–2026 <b>明雨 Mingyu</b> · <i>Keep building, keep playing.</i></p>
-
-<p align="center"><sub>Made with ☕ · 💻 · ✨ | Powered by Qoder</sub></p>

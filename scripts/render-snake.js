@@ -12,7 +12,10 @@ const path = require('path');
   fs.mkdirSync(outDir, { recursive: true });
   for (const f of fs.readdirSync(outDir)) fs.unlinkSync(path.join(outDir, f));
 
-  const browser = await chromium.launch({ channel: 'msedge', headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    channel: process.platform === 'win32' ? 'msedge' : undefined,
+  });
   const page = await browser.newPage({ viewport: { width: 880, height: 192 }, deviceScaleFactor: dpr });
   const html = fs.readFileSync(htmlFile, 'utf8');
   await page.setContent(html, { waitUntil: 'load' });

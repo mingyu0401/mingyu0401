@@ -42,8 +42,16 @@ jobs:
           node scripts/build-banner.js
           node scripts/render-snake.js dist/banner.html frames-banner 10 8 2
           mkdir -p assets
-          "$FF" -y -framerate 10 -i frames-banner/frame-%04d.png -vf "scale=880:192:flags=lanczos,palettegen=max_colors=256:stats_mode=diff" frames-banner/palette.png
-          "$FF" -y -framerate 10 -i frames-banner/frame-%04d.png -i frames-banner/palette.png -lavfi "scale=880:192:flags=lanczos,paletteuse=dither=sierra2_4a:diff_mode=rectangle" -loop 0 assets/banner.gif
+          "$FF" -y -framerate 10 -i frames-banner/frame-%04d.png -vf "fps=6,scale=880:192:flags=lanczos,palettegen=max_colors=128:stats_mode=full" frames-banner/palette.png
+          "$FF" -y -framerate 10 -i frames-banner/frame-%04d.png -i frames-banner/palette.png -lavfi "fps=6,scale=880:192:flags=lanczos,paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle" -loop 0 assets/banner.gif
+
+      - name: Refresh profile statistics
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/build-profile-stats.js "${{ github.repository_owner }}"
+          node scripts/build-badges.js
 
       - name: Commit regenerated assets to main
         run: |
@@ -51,5 +59,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg assets/
           sed -i -E "s/© ([0-9]{4})–[0-9]{4}/© \1–$(date -u +%Y)/" README.md
-          git add assets/banner.gif assets/github-contribution-grid-snake.svg assets/github-contribution-grid-snake-dark.svg README.md
+          git add assets/banner.gif assets/github-contribution-grid-snake.svg assets/github-contribution-grid-snake-dark.svg assets/profile-*.svg assets/badge-*.svg assets/badges.json README.md
           git diff --cached --quiet || (git commit -m "chore: regenerate snake animation" && git push)
