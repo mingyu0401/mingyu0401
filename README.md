@@ -110,10 +110,7 @@
 
 ## 联系我
 
-- **网站** · [www.mingyu0401.com](https://www.mingyu0401.com)
 - **邮箱** · [mingyu0401@qq.com](mailto:mingyu0401@qq.com)
-- **QQ** · `1040132790`
-- **微信** · `mingyu1145141`
 
 ---
 
