@@ -115,6 +115,6 @@
 ---
 
 <p align="center">
-  © 2013–2026 <strong>明雨 Mingyu</strong> · <em>Keep building, keep playing.</em><br/>
+  © 2013–2027 <strong>明雨 Mingyu</strong> · <em>Keep building, keep playing.</em><br/>
   <sub>Made with ☕ · 💻 · ✨ | Powered by Qoder</sub>
 </p>
