@@ -10,9 +10,9 @@
     <g clip-path="url(#language-bar)">
       <rect x="22.00" y="59" width="204.46" height="10" fill="#9b87ff"/>
       <rect x="226.46" y="59" width="45.30" height="10" fill="#63e6c1"/>
-      <rect x="271.77" y="59" width="40.55" height="10" fill="#ff9dc5"/>
-      <rect x="312.32" y="59" width="15.14" height="10" fill="#ffb576"/>
-      <rect x="327.46" y="59" width="5.64" height="10" fill="#76baff"/>
+      <rect x="271.76" y="59" width="40.55" height="10" fill="#ff9dc5"/>
+      <rect x="312.31" y="59" width="15.14" height="10" fill="#ffb576"/>
+      <rect x="327.45" y="59" width="5.65" height="10" fill="#76baff"/>
       <rect x="333.11" y="59" width="4.89" height="10" fill="#d8df78"/>
     </g>
     <circle cx="25" cy="90" r="3.5" fill="#9b87ff"/>
